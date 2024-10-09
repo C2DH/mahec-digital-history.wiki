@@ -32,7 +32,7 @@ Click on `/people` to go in the folder.
 Then, from the GH main interface, go to `Add file` and select `+ Create new file`
 First you need to name your file. Please follow this naming convention: [first name]-[last name].md (do not forget to add the extension .md!!!). 
 Then go to the main box in front of you, you are in mode "Edit" (next to "Preview"). Enter the following zone as it is: 
-
+```
 ---
 id: firstname-familyname  
 category: class 
@@ -41,6 +41,7 @@ ordering: familyname
 subheading: Student
 title: fullname OR Student + initials (initial of firstname + initial of lastname) 
 ---
+```
 
 [Description of the person here]  
 
