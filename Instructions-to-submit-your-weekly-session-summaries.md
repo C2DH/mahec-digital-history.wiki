@@ -41,8 +41,9 @@ ordering: familyname
 subheading: Student
 title: fullname OR Student + initials (initial of firstname + initial of lastname) 
 ---
-```
 
-[Description of the person here]  
+[Description of the person here] 
+
+``` 
 
 ### Create your summaries file 
